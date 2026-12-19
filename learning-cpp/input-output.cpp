@@ -1,4 +1,4 @@
-// q1: Read an int, double, char, bool, string, and then a full line with
+// Read an int, double, char, bool, string, and then a full line with
 // getline in one run. Hit the cin >> n then getline newline bug on purpose, fix
 // it with cin.ignore(), and print the double with 2 fixed decimals
 // (setprecision, fixed).

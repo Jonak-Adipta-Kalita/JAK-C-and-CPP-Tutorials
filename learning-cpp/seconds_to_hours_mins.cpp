@@ -1,3 +1,5 @@
+// Read a number of seconds and convert it to hours, minutes, and seconds.
+
 #include <iostream>
 #include <math.h>
 using namespace std;
